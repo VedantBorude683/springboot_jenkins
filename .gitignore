@@ -31,5 +31,4 @@ build/
 
 ### VS Code ###
 .vscode/
-# Don't commit local configuration
-src/main/resources/application.properties
+

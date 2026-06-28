@@ -2,6 +2,3 @@ spring.application.name=springsecurity
 spring.security.user.name=vedant
 spring.security.user.password=borude
 
-spring.datasource.url=${DB_URL}
-spring.datasource.username=${DB_USERNAME}
-spring.datasource.password=${DB_PASSWORD}
